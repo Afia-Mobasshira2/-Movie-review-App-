@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:movie_review_app/providers/movie_provider.dart';
 import 'package:provider/provider.dart';
-import 'providers/movie_provider.dart';
+
 
 void main() {
   runApp(
