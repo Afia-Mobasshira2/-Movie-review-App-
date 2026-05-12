@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import '../models/movie_model.dart';
-import '../services/api_service.dart';
+import 'package:movie_review_app/models/movie_model.dart';
+import 'package:movie_review_app/services/api_service.dart';
+
 
 class MovieProvider with ChangeNotifier {
   final ApiService _apiService = ApiService();

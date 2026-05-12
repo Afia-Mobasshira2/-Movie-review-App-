@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import '../models/movie_model.dart';
+import 'package:movie_review_app/models/movie_model.dart';
 
 class ApiService {
   // Replace with your actual TMDB API Key
